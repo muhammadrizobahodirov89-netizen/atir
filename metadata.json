@@ -1,0 +1,6 @@
+{
+  "name": "Aromé Toshkent — Parfyumeriya va AI Stilist",
+  "description": "100% original va nishaviy atirlar butigi hamda shaxsiy parfyumer-stilist AI konsultanti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
